@@ -1,0 +1,10 @@
+nvidia-gpu-monitor-jupyter/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── requirements.txt
+├── environment.yml (optional)
+├── gpu_monitor.ipynb
+└── examples/
+    └── screenshot.png (optional - add screenshots)
